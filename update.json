@@ -9,22 +9,22 @@
                   "设置新增“关于”，可查看版本号和更新日志",
                   "支持从公开更新仓库检查新版，由用户确认后下载并安装",
                   "更新包支持文件大小与 SHA-256 完整性校验",
-                  "更新检查支持 CDN 自动切换，提升不同网络环境下的可用性"
+                  "更新检查支持多个 CDN 备用地址，提升不同网络环境下的可用性"
               ],
     "releaseUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/tag/v2.0.5",
     "manifestUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@main/update.json",
     "assets":  {
                    "arm64-v8a":  {
                                      "fileName":  "LianQinShiGuang-Android-64bit.apk",
-                                     "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@v2.0.5/LianQinShiGuang-Android-64bit.apk",
+                                     "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@release-2.0.5/LianQinShiGuang-Android-64bit.apk",
                                      "sizeBytes":  20314107,
-                                     "sha256":  "bd12dd2bda8ebf11dcbd1ca1b593e90398ec754d1158a8e94bfac1c8768e76f7"
+                                     "sha256":  "e4d22c53d5a533ccdabcc583693ccabe2b2323951ce05a0ee8527937fbb7c839"
                                  },
                    "armeabi-v7a":  {
                                        "fileName":  "LianQinShiGuang-Android-32bit.apk",
-                                       "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@v2.0.5/LianQinShiGuang-Android-32bit.apk",
+                                       "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@release-2.0.5/LianQinShiGuang-Android-32bit.apk",
                                        "sizeBytes":  18084047,
-                                       "sha256":  "773105f5561faeb4fa9ef33e3f0c85677436d990a8b3dec4ae88f85ce2fb9031"
+                                       "sha256":  "53e501f88361fc31e92935b09cc7646aec9e6590973e7f185a74cc64c1695308"
                                    }
                }
 }
