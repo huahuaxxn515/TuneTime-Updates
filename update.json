@@ -1,0 +1,29 @@
+{
+    "schemaVersion":  1,
+    "publishedDate":  "2026-12-26",
+    "versionCode":  217,
+    "versionName":  "2.0.3",
+    "minimumSupportedVersionCode":  0,
+    "mandatory":  false,
+    "notes":  [
+                  "正式签名安卓版本",
+                  "支持 Android 8.0 及以上",
+                  "支持专注计时、曲库、统计、周期报和数据备份"
+              ],
+    "releaseUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/tag/v2.0.3",
+    "manifestUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/latest/download/update.json",
+    "assets":  {
+                   "arm64-v8a":  {
+                                     "fileName":  "LianQinShiGuang-Android-64bit.apk",
+                                     "downloadUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/download/v2.0.3/LianQinShiGuang-Android-64bit.apk",
+                                     "sizeBytes":  20177999,
+                                     "sha256":  "0b4a656238a24bb8d29a67ea9ec6f44284f2c0d27f614b1ed65c2181bbc57a60"
+                                 },
+                   "armeabi-v7a":  {
+                                       "fileName":  "LianQinShiGuang-Android-32bit.apk",
+                                       "downloadUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/download/v2.0.3/LianQinShiGuang-Android-32bit.apk",
+                                       "sizeBytes":  17964323,
+                                       "sha256":  "2ac62ae13bc56a0268fb28ebd86218dde8dac70171326414d0238f7b0e846824"
+                                   }
+               }
+}
