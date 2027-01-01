@@ -17,13 +17,13 @@
     "assets":  {
                    "arm64-v8a":  {
                                      "fileName":  "LianQinShiGuang-Android-64bit.apk",
-                                     "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@release-2.0.7/LianQinShiGuang-Android-64bit.apk",
+                                     "downloadUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/download/v2.0.7/LianQinShiGuang-Android-64bit.apk",
                                      "sizeBytes":  20314623,
                                      "sha256":  "04a1ad1913926a9037c7f04c56107fd2183e39c2b07b8a8b69f9900a22768427"
                                  },
                    "armeabi-v7a":  {
                                        "fileName":  "LianQinShiGuang-Android-32bit.apk",
-                                       "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@release-2.0.7/LianQinShiGuang-Android-32bit.apk",
+                                       "downloadUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/download/v2.0.7/LianQinShiGuang-Android-32bit.apk",
                                        "sizeBytes":  18100947,
                                        "sha256":  "9b5f8bb39d5aa742bffecd967895c5c61c15edc645fb36546639e7300a0f059d"
                                    }
