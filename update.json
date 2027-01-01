@@ -1,31 +1,31 @@
 {
     "schemaVersion":  1,
     "publishedDate":  "2026-12-26",
-    "versionCode":  2220,
-    "versionName":  "2.0.6",
+    "versionCode":  2221,
+    "versionName":  "2.0.7",
     "minimumSupportedVersionCode":  0,
     "mandatory":  false,
     "notes":  [
-                  "设置新增“关于”，可查看版本号和更新日志",
-                  "支持从公开更新仓库检查新版，由用户确认后下载并安装",
-                  "更新包支持文件大小与 SHA-256 完整性校验",
-                  "更新检查支持多个 CDN 地址自动回退",
-                  "日志文件改为独立子页面并优化列表与操作区"
+                  "回收站界面改版，并支持一键清空和关联记录清理",
+                  "坚果云同步前增加合并、覆盖规则说明与二次确认",
+                  "快速添加默认时长改为 0，专注选曲顺序与目录显示优化",
+                  "每日目标实时同步，饼图列表高亮动画更自然",
+                  "历史加载、曲目总览、层级菜单和设置卡片细节优化"
               ],
-    "releaseUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/tag/v2.0.6",
+    "releaseUrl":  "https://github.com/huahuaxxn515/TuneTime-Updates/releases/tag/v2.0.7",
     "manifestUrl":  "https://raw.githubusercontent.com/huahuaxxn515/TuneTime-Updates/main/update.json",
     "assets":  {
                    "arm64-v8a":  {
                                      "fileName":  "LianQinShiGuang-Android-64bit.apk",
-                                     "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@release-2.0.6/LianQinShiGuang-Android-64bit.apk",
-                                     "sizeBytes":  20314479,
-                                     "sha256":  "09b7034db9fd953223e5159943dfebace892511c4587c5899dd6907da449e59e"
+                                     "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@release-2.0.7/LianQinShiGuang-Android-64bit.apk",
+                                     "sizeBytes":  20314623,
+                                     "sha256":  "04a1ad1913926a9037c7f04c56107fd2183e39c2b07b8a8b69f9900a22768427"
                                  },
                    "armeabi-v7a":  {
                                        "fileName":  "LianQinShiGuang-Android-32bit.apk",
-                                       "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@release-2.0.6/LianQinShiGuang-Android-32bit.apk",
-                                       "sizeBytes":  18084419,
-                                       "sha256":  "633b0100337cedf37a0a597a4b01de3aea0477aae30a2790fb02b8ace1444fab"
+                                       "downloadUrl":  "https://fastly.jsdelivr.net/gh/huahuaxxn515/TuneTime-Updates@release-2.0.7/LianQinShiGuang-Android-32bit.apk",
+                                       "sizeBytes":  18100947,
+                                       "sha256":  "9b5f8bb39d5aa742bffecd967895c5c61c15edc645fb36546639e7300a0f059d"
                                    }
                }
 }
